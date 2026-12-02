@@ -10,6 +10,7 @@
 *://*.4pda.ws/*
 *://*.4pna.com/*
 *://*.5sim.net/*
+*://*.64.media.tumblr.com/*
 *://*.7dniv.rv.ua/*
 *://*.7tv.app/*
 *://*.7tv.io/*
@@ -1808,5 +1809,5 @@
 *://*.zolika1351.pages.dev/*
 *://*.zona.media/*
 #END
-# Domain count: 1807
-# Generated on: 2026-12-01 18:19:22 (MSK)
+# Domain count: 1808
+# Generated on: 2026-12-02 23:59:04 (MSK)
