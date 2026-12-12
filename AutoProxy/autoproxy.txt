@@ -1,5 +1,5 @@
 [AutoProxy 0.2.9]
-! Generated on : 2026-12-11 17:28:39 (MSK)
+! Generated on : 2026-12-12 17:19:21 (MSK)
 ! Domain count: 1808
 
 ||.ua
