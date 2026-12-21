@@ -1810,4 +1810,4 @@
 *://*.zona.media/*
 #END
 # Domain count: 1808
-# Generated on: 2026-12-20 07:27:39 (MSK)
+# Generated on: 2026-12-21 07:53:29 (MSK)
