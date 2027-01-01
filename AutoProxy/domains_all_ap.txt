@@ -1,6 +1,6 @@
 [AutoProxy 0.2.9]
 ! Domain count: 81460
-! Generated on 2026-12-31 08:45:39 (MSK)
+! Generated on 2027-01-01 09:05:49 (MSK)
 
 ||0.nb-novorossiysk.net
 ||0.torlink.site
