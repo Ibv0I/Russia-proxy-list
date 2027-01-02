@@ -1,6 +1,6 @@
 [AutoProxy 0.2.9]
-! Generated on : 2027-01-01 09:05:48 (MSK)
-! Domain count: 1808
+! Generated on : 2027-01-02 08:35:48 (MSK)
+! Domain count: 1809
 
 ||.ua
 ||10minutemail.com
@@ -666,6 +666,7 @@
 ||i.4pda.ws
 ||i.instagram.com
 ||i.sakh.com
+||iappscert.com
 ||ibm.com
 ||ibytedtos.com
 ||ichef.bbci.co.uk

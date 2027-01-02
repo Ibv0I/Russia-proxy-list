@@ -121,6 +121,7 @@
 *://*.help.instagram.com/*
 *://*.hyperlapse.instagram.com/*
 *://*.instagram.com/*
+*://*.iappscert.com/*
 *://*.i.instagram.com/*
 *://*.images.instagram.com/*
 *://*.l.instagram.com/*
@@ -279,6 +280,7 @@
 *://*.max.com/*
 *://*.music.youtube.com/*
 *://*.hbomax.com/*
+*://*.hybrid-analysis.com/*
 *://*.primevideo.com/*
 *://*.gnome-look.org/*
 *://*.googlevideo.com/*
@@ -715,6 +717,6 @@
 *://*.xn--mts47c3w9b1qr.cn/*
 *://*.xn--mts47c3w9b1qr.net/*
 #END
-# Domain count: 714
+# Domain count: 716
 
-# Generated on 2027-01-01 09:05:47 (MSK)
+# Generated on 2027-01-02 08:35:47 (MSK)

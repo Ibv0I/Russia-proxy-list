@@ -664,6 +664,7 @@
 *://*.i.4pda.ws/*
 *://*.i.instagram.com/*
 *://*.i.sakh.com/*
+*://*.iappscert.com/*
 *://*.ibm.com/*
 *://*.ibytedtos.com/*
 *://*.ichef.bbci.co.uk/*
@@ -1809,5 +1810,5 @@
 *://*.zolika1351.pages.dev/*
 *://*.zona.media/*
 #END
-# Domain count: 1808
-# Generated on: 2027-01-01 09:05:47 (MSK)
+# Domain count: 1809
+# Generated on: 2027-01-02 08:35:47 (MSK)
